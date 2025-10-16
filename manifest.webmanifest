@@ -1,0 +1,8 @@
+{
+  "name": "Graph Tracker Pro",
+  "short_name": "GTP",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#071026",
+  "theme_color": "#14b8a6"
+}

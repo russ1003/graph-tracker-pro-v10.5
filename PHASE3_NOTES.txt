@@ -1,0 +1,1 @@
+Biometric omitted. PIN remains primary security.\nMerged from v10.4 and extended for Phase 3.

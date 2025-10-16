@@ -1,0 +1,106 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* =====================================================
+   🌈 Graph Tracker Pro v15.1 – Custom Neon Layer
+   ===================================================== */
+
+/* Global resets & smoothing */
+html, body {
+  @apply antialiased scroll-smooth;
+  background-color: #000;
+  color: #fff;
+}
+
+/* Accent-driven shadows */
+.neon-glow {
+  box-shadow: 0 0 15px var(--accent, #00ffff), 0 0 40px var(--accent, #00ffff33);
+  transition: box-shadow 0.4s ease, color 0.3s ease;
+}
+
+/* Panel styling */
+.panel {
+  @apply rounded-2xl p-6 bg-gray-900/60 backdrop-blur-xl shadow-soft;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Neon accent buttons */
+.btn-neon {
+  background: var(--accent, #00ffff);
+  color: #000;
+  box-shadow: 0 0 15px var(--accent, #00ffff);
+  transition: all 0.3s ease;
+}
+.btn-neon:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px var(--accent, #00ffff);
+}
+
+/* Input fields */
+.input-neon {
+  @apply px-3 py-2 rounded-lg border border-gray-700 bg-gray-900/60 text-white w-full;
+  transition: border 0.3s ease, box-shadow 0.3s ease;
+}
+.input-neon:focus {
+  border-color: var(--accent, #00ffff);
+  box-shadow: 0 0 10px var(--accent, #00ffff55);
+  outline: none;
+}
+
+/* Data cards and metrics */
+.metric-card {
+  @apply rounded-xl p-4 text-center bg-gray-800/50 backdrop-blur-md;
+  border: 1px solid rgba(255,255,255,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.metric-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 20px var(--accent, #00ffff55);
+}
+
+/* Animations */
+@keyframes pulseGlow {
+  0%, 100% {
+    box-shadow: 0 0 10px var(--accent, #00ffff55);
+  }
+  50% {
+    box-shadow: 0 0 25px var(--accent, #00ffff);
+  }
+}
+.glow-animate {
+  animation: pulseGlow 3s infinite ease-in-out;
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0a0a0a;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--accent, #00ffff55);
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent, #00ffff);
+}
+
+/* Typography */
+h1, h2, h3, h4 {
+  @apply font-bold tracking-wide;
+}
+p {
+  @apply text-gray-300 leading-relaxed;
+}
+
+/* Global fade animation */
+.fade-in {
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+  0% { opacity: 0; transform: translateY(10px); }
+  100% { opacity: 1; transform: translateY(0); }
+}

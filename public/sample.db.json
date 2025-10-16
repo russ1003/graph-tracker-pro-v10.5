@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "generated": "2025-10-12T19:36:39.714257",
+    "demo": true
+  },
+  "salary": {
+    "baseMonthly": 35000,
+    "hourlyRate": 198.86,
+    "dailyRate": 1590.91
+  },
+  "settings": {
+    "theme": "dark",
+    "currency": "PHP",
+    "autoSync": false,
+    "autoSyncIntervalMin": 30,
+    "googleClientId": ""
+  },
+  "trackerLogs": [
+    {
+      "date": "2025-10-01",
+      "start": "09:00",
+      "end": "18:00",
+      "durationHours": 9,
+      "otHours": 0,
+      "ndHours": 0,
+      "type": "work"
+    }
+  ],
+  "extras": {
+    "freelance": [],
+    "expenses": []
+  },
+  "journal": []
+}

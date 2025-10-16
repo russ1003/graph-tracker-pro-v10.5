@@ -1,0 +1,9 @@
+{
+  "name": "Graph Finance Tracker Pro",
+  "short_name": "FinanceTracker",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#00B8A9",
+  "icons": []
+}
